@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Placeholder emblem. To use your own logo, replace this file (keep the name ic_semaga_emblem). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- outer pentagon -->
+    <path
+        android:fillColor="#FF1E2A8A"
+        android:pathData="M60,4 L114,43 L93,110 L27,110 L6,43 Z" />
+    <!-- inner pentagon -->
+    <path
+        android:fillColor="#FF3FA9F5"
+        android:pathData="M60,12 L106,45.5 L88,103 L32,103 L14,45.5 Z" />
+    <!-- open book -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M30,58 C40,54 52,55 59,61 L59,88 C52,82 40,81 30,85 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M90,58 C80,54 68,55 61,61 L61,88 C68,82 80,81 90,85 Z" />
+    <!-- star -->
+    <path
+        android:fillColor="#FFFFD54F"
+        android:pathData="M60,24 L63.5,33 L73,33.5 L65.5,39.5 L68,48.5 L60,43.5 L52,48.5 L54.5,39.5 L47,33.5 L56.5,33 Z" />
+</vector>

@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">CBT SEMAGA</string>
+    <string name="app_full_name">Computer Based Test SEMAGA</string>
+    <string name="foundation_title">CBT SEMAGA</string>
+    <string name="foundation_subtitle">Computer Based Test</string>
+    <string name="foundation_phase">Fase 1 · Fondasi Proyek</string>
+    <string name="foundation_db_checking">Memeriksa basis data…</string>
+    <string name="foundation_db_ready">Basis data siap · skema v%1$d · %2$d pengguna</string>
+    <string name="foundation_db_error">Basis data gagal dibuka: %1$s</string>
+    <string name="foundation_settings">Mode Keamanan Ketat: %1$s</string>
+    <string name="on">Aktif</string>
+    <string name="off">Nonaktif</string>
+    <string name="cd_emblem">Lambang aplikasi</string>
+</resources>
