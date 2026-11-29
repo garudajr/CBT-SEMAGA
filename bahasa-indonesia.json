@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "id": "bahasa-indonesia",
+    "subject": "Bahasa Indonesia",
+    "examTitle": "Simulasi ASAS Ganjil 2026/2027",
+    "grade": "XI-2",
+    "defaultSession": 1,
+    "defaultDurationMinutes": 120
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "materi": "Teks Argumentasi",
+      "indikator": "Membedakan kalimat fakta dan opini dalam paragraf argumentasi",
+      "stimulus": "(1) Kantin SMA Harapan Bangsa mulai menerapkan kebijakan bebas plastik sekali pakai sejak Agustus 2026. (2) Berdasarkan survei OSIS terhadap 320 siswa pada bulan Oktober, 68 persen siswa kini membawa botol minum sendiri. (3) Kebijakan ini sebaiknya ditiru oleh semua sekolah di Jawa Timur. (4) Volume sampah plastik di tempat pembuangan sekolah turun dari 25 kilogram menjadi 9 kilogram per minggu. (5) Menurut saya, perubahan ini merupakan langkah paling penting dalam sejarah sekolah tersebut.",
+      "image": null,
+      "question": "Kalimat opini dalam paragraf tersebut ditandai dengan nomor ...",
+      "options": [
+        { "id": "a", "text": "(1) dan (2)" },
+        { "id": "b", "text": "(2) dan (4)" },
+        { "id": "c", "text": "(3) dan (5)" },
+        { "id": "d", "text": "(1) dan (4)" },
+        { "id": "e", "text": "(4) dan (5)" }
+      ],
+      "answer": "c",
+      "weight": 1,
+      "explanation": "Opini adalah pendapat pribadi yang kebenarannya belum dapat dibuktikan. Kalimat (3) memuat kata 'sebaiknya' (saran/penilaian), dan kalimat (5) diawali 'Menurut saya' serta memuat penilaian subjektif 'paling penting'. Kalimat (1), (2), dan (4) berisi data waktu, angka survei, dan ukuran yang dapat dibuktikan sehingga termasuk fakta."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "materi": "Teks Berita",
+      "indikator": "Menentukan unsur kebahasaan teks berita yang tepat",
+      "stimulus": null,
+      "image": null,
+      "question": "Pilih **semua** pernyataan yang tepat mengenai kaidah kebahasaan teks berita (jawaban lebih dari satu):",
+      "options": [
+        { "id": "a", "text": "Menggunakan kalimat langsung untuk mengutip pernyataan narasumber." },
+        { "id": "b", "text": "Menggunakan banyak kata bermakna konotatif agar berita terasa lebih menarik." },
+        { "id": "c", "text": "Menggunakan keterangan waktu dan tempat yang jelas." },
+        { "id": "d", "text": "Menggunakan kata ganti orang pertama \"saya\" sebagai sudut pandang penulis berita." },
+        { "id": "e", "text": "Menggunakan kata kerja tindakan, seperti meresmikan, menyerahkan, dan meninjau." }
+      ],
+      "answer": ["a", "c", "e"],
+      "weight": 2,
+      "explanation": "Teks berita bersifat objektif dan faktual sehingga (a) memakai kalimat langsung untuk mengutip narasumber, (c) memuat keterangan waktu dan tempat yang jelas, dan (e) banyak memakai kata kerja tindakan (material). Pernyataan (b) salah karena berita mengutamakan kata bermakna denotatif, sedangkan (d) salah karena penulis berita memakai sudut pandang orang ketiga, bukan 'saya'."
+    },
+    {
+      "id": "q3",
+      "type": "true_false",
+      "materi": "Kaidah Kebahasaan",
+      "indikator": "Mengevaluasi kebenaran penggunaan konjungsi kausalitas",
+      "stimulus": null,
+      "image": null,
+      "question": "Kata __sehingga__ pada kalimat \"Hujan turun deras semalaman sehingga jalan di depan sekolah tergenang\" merupakan konjungsi kausalitas yang menyatakan hubungan akibat.",
