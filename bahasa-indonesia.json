@@ -9,48 +9,260 @@
   },
   "questions": [
     {
-      "id": "q1",
+      "id": "bind-01",
       "type": "single_choice",
       "materi": "Teks Argumentasi",
-      "indikator": "Membedakan kalimat fakta dan opini dalam paragraf argumentasi",
-      "stimulus": "(1) Kantin SMA Harapan Bangsa mulai menerapkan kebijakan bebas plastik sekali pakai sejak Agustus 2026. (2) Berdasarkan survei OSIS terhadap 320 siswa pada bulan Oktober, 68 persen siswa kini membawa botol minum sendiri. (3) Kebijakan ini sebaiknya ditiru oleh semua sekolah di Jawa Timur. (4) Volume sampah plastik di tempat pembuangan sekolah turun dari 25 kilogram menjadi 9 kilogram per minggu. (5) Menurut saya, perubahan ini merupakan langkah paling penting dalam sejarah sekolah tersebut.",
+      "indikator": "Mengidentifikasi kalimat fakta sebagai penguat argumen dalam paragraf",
+      "stimulus": "(1) Diversifikasi pangan lokal menjadi langkah strategis untuk mengurangi ketergantungan Indonesia terhadap impor gandum. (2) Berdasarkan data Badan Pusat Statistik (BPS), volume impor gandum Indonesia mencapai lebih dari 10 juta ton per tahun. (3) Masyarakat seharusnya mulai membiasakan mengonsumsi sorgum, singkong, dan sagu sebagai sumber karbohidrat utama. (4) Ketahanan pangan keluarga akan jauh lebih kokoh apabila bahan pangan mudah ditanam di pekarangan sendiri. (5) Pemerintah daerah pun perlu lebih gencar mengampanyekan gerakan pangan beragam.",
       "image": null,
-      "question": "Kalimat opini dalam paragraf tersebut ditandai dengan nomor ...",
+      "question": "Kalimat yang berisi fakta untuk mendukung argumen penulis pada paragraf tersebut ditunjukkan oleh nomor ....",
       "options": [
-        { "id": "a", "text": "(1) dan (2)" },
-        { "id": "b", "text": "(2) dan (4)" },
-        { "id": "c", "text": "(3) dan (5)" },
-        { "id": "d", "text": "(1) dan (4)" },
-        { "id": "e", "text": "(4) dan (5)" }
+        {
+          "id": "a",
+          "text": "(1)"
+        },
+        {
+          "id": "b",
+          "text": "(2)"
+        },
+        {
+          "id": "c",
+          "text": "(3)"
+        },
+        {
+          "id": "d",
+          "text": "(4)"
+        },
+        {
+          "id": "e",
+          "text": "(5)"
+        }
+      ],
+      "answer": "b",
+      "weight": 1,
+      "explanation": "Kalimat (2) memuat data kuantitatif yang dapat diverifikasi kebenarannya dari sumber resmi BPS (volume impor gandum lebih dari 10 juta ton per tahun). Sementara kalimat (1), (3), (4), dan (5) merupakan opini atau saran penulis."
+    },
+    {
+      "id": "bind-02",
+      "type": "single_choice",
+      "materi": "Teks Argumentasi",
+      "indikator": "Menentukan pola pengembangan paragraf argumentasi (sebab-akibat / deduktif)",
+      "stimulus": "Curah hujan ekstrem yang mengguyur wilayah hulu sungai selama tiga hari berturut-turut menyebabkan debit air meningkat drastis. Kondisi tersebut diperparah oleh berkurangnya daerah resapan air akibat alih fungsi lahan menjadi permukiman padat. Akibatnya, tanggul sungai tidak mampu menampung volume air sehingga banjir merendam ratusan rumah warga di wilayah hilir.",
+      "image": null,
+      "question": "Pola pengembangan penalaran yang digunakan dalam kutipan teks argumentasi tersebut adalah ....",
+      "options": [
+        {
+          "id": "a",
+          "text": "Generalisasi"
+        },
+        {
+          "id": "b",
+          "text": "Analogi"
+        },
+        {
+          "id": "c",
+          "text": "Sebab-akibat (kausalitas)"
+        },
+        {
+          "id": "d",
+          "text": "Akibat-sebab"
+        },
+        {
+          "id": "e",
+          "text": "Definisi luas"
+        }
       ],
       "answer": "c",
       "weight": 1,
-      "explanation": "Opini adalah pendapat pribadi yang kebenarannya belum dapat dibuktikan. Kalimat (3) memuat kata 'sebaiknya' (saran/penilaian), dan kalimat (5) diawali 'Menurut saya' serta memuat penilaian subjektif 'paling penting'. Kalimat (1), (2), dan (4) berisi data waktu, angka survei, dan ukuran yang dapat dibuktikan sehingga termasuk fakta."
+      "explanation": "Paragraf diawali dengan pemaparan faktor penyebab (curah hujan ekstrem dan berkurangnya daerah resapan air), lalu ditutup dengan pernyataan akibat yang ditandai konjungsi 'Akibatnya' (banjir merendam ratusan rumah)."
     },
     {
-      "id": "q2",
+      "id": "bind-03",
       "type": "multiple_choice",
       "materi": "Teks Berita",
-      "indikator": "Menentukan unsur kebahasaan teks berita yang tepat",
-      "stimulus": null,
+      "indikator": "Menentukan kaidah kebahasaan yang dominan dalam teks berita",
+      "stimulus": "Kepala Dinas Lingkungan Hidup menyampaikan bahwa program bank sampah sekolah di Kota Blitar berhasil mengurangi timbulan sampah plastik sebesar 28 persen selama semester ini. Kegiatan tersebut melibatkan puluhan kader lingkungan siswa sejak awal tahun ajaran.",
       "image": null,
-      "question": "Pilih **semua** pernyataan yang tepat mengenai kaidah kebahasaan teks berita (jawaban lebih dari satu):",
+      "question": "Pilihlah dua kaidah kebahasaan teks berita yang tampak pada kutipan tersebut!",
       "options": [
-        { "id": "a", "text": "Menggunakan kalimat langsung untuk mengutip pernyataan narasumber." },
-        { "id": "b", "text": "Menggunakan banyak kata bermakna konotatif agar berita terasa lebih menarik." },
-        { "id": "c", "text": "Menggunakan keterangan waktu dan tempat yang jelas." },
-        { "id": "d", "text": "Menggunakan kata ganti orang pertama \"saya\" sebagai sudut pandang penulis berita." },
-        { "id": "e", "text": "Menggunakan kata kerja tindakan, seperti meresmikan, menyerahkan, dan meninjau." }
+        {
+          "id": "a",
+          "text": "Penggunaan verba pewarta (seperti 'menyampaikan')"
+        },
+        {
+          "id": "b",
+          "text": "Penggunaan kalimat tidak langsung untuk melaporkan pernyataan narasumber"
+        },
+        {
+          "id": "c",
+          "text": "Penggunaan kalimat imperatif (perintah) kepada pembaca"
+        },
+        {
+          "id": "d",
+          "text": "Penggunaan majas personifikasi secara dominan"
+        }
       ],
-      "answer": ["a", "c", "e"],
+      "answer": [
+        "a",
+        "b"
+      ],
       "weight": 2,
-      "explanation": "Teks berita bersifat objektif dan faktual sehingga (a) memakai kalimat langsung untuk mengutip narasumber, (c) memuat keterangan waktu dan tempat yang jelas, dan (e) banyak memakai kata kerja tindakan (material). Pernyataan (b) salah karena berita mengutamakan kata bermakna denotatif, sedangkan (d) salah karena penulis berita memakai sudut pandang orang ketiga, bukan 'saya'."
+      "explanation": "Kutipan berita menggunakan verba pewarta 'menyampaikan' yang diikuti konjungsi 'bahwa' sebagai bentuk kalimat tidak langsung dari pernyataan Kepala Dinas Lingkungan Hidup."
     },
     {
-      "id": "q3",
+      "id": "bind-04",
+      "type": "single_choice",
+      "materi": "Teks Berita",
+      "indikator": "Menganalisis struktur piramida terbalik pada bagian teras berita (lead)",
+      "stimulus": "BLITAR — Sebanyak 120 pelajar tingkat SMA mengikuti pelatihan jurnalistik dan literasi digital yang diselenggarakan di Aula Dinas Pendidikan Kota Blitar, Sabtu (14/11/2026), guna meningkatkan kemampuan verifikasi informasi di media sosial.",
+      "image": null,
+      "question": "Unsur adiksimba (5W+1H) yang TIDAK terdapat dalam teras berita tersebut adalah ....",
+      "options": [
+        {
+          "id": "a",
+          "text": "Apa (peristiwa yang terjadi)"
+        },
+        {
+          "id": "b",
+          "text": "Siapa (peserta kegiatan)"
+        },
+        {
+          "id": "c",
+          "text": "Di mana dan kapan peristiwa berlangsung"
+        },
+        {
+          "id": "d",
+          "text": "Mengapa kegiatan diselenggarakan"
+        },
+        {
+          "id": "e",
+          "text": "Bagaimana teknis pelaksanaan lomba di akhir acara"
+        }
+      ],
+      "answer": "e",
+      "weight": 1,
+      "explanation": "Teras berita sudah memuat Siapa (120 pelajar SMA), Apa (pelatihan jurnalistik dan literasi digital), Di mana (Aula Dinas Pendidikan Kota Blitar), Kapan (Sabtu, 14/11/2026), dan Mengapa (guna meningkatkan kemampuan verifikasi informasi). Unsur Bagaimana teknis pelaksanaan tidak ada."
+    },
+    {
+      "id": "bind-05",
       "type": "true_false",
-      "materi": "Kaidah Kebahasaan",
-      "indikator": "Mengevaluasi kebenaran penggunaan konjungsi kausalitas",
+      "materi": "Teks Persuasi",
+      "indikator": "Mengevaluasi fungsi bagian rangkaian argumen dalam teks persuasi",
       "stimulus": null,
       "image": null,
-      "question": "Kata __sehingga__ pada kalimat \"Hujan turun deras semalaman sehingga jalan di depan sekolah tergenang\" merupakan konjungsi kausalitas yang menyatakan hubungan akibat.",
+      "question": "Dalam struktur teks persuasi, bagian 'rangkaian argumen' berfungsi menyajikan sejumlah pendapat dan fakta pendukung sebelum penulis menyampaikan ajakan utama kepada pembaca.",
+      "answer": true,
+      "weight": 1,
+      "explanation": "Pernyataan tersebut BENAR. Struktur teks persuasi terdiri atas pengenalan isu, rangkaian argumen (berisi pendapat dan fakta penguat), pernyataan ajakan, serta penegasan kembali."
+    },
+    {
+      "id": "bind-06",
+      "type": "true_false",
+      "materi": "Kaidah Kebahasaan",
+      "indikator": "Membedakan penggunaan konjungsi kausalitas dan konjungsi temporal",
+      "stimulus": "Kalimat: 'Setelah seluruh peserta memasuki ruang ujian, pengawas membacakan tata tertib pelaksanaan asesmen.'",
+      "image": null,
+      "question": "Kata 'Setelah' pada kalimat tersebut termasuk konjungsi kausalitas karena menjelaskan alasan pengawas membacakan tata tertib.",
+      "answer": false,
+      "weight": 1,
+      "explanation": "Pernyataan tersebut SALAH. Kata 'Setelah' merupakan konjungsi temporal (penanda urutan waktu), bukan konjungsi kausalitas (sebab-akibat seperti 'karena', 'sebab', atau 'oleh karena itu')."
+    },
+    {
+      "id": "bind-07",
+      "type": "single_choice",
+      "materi": "Cerita Pendek (Cerpen)",
+      "indikator": "Menentukan nilai moral/sosial yang terkandung dalam kutipan cerpen",
+      "stimulus": "Meski hasil panen cabai tahun ini merosot akibat serangan hama, Pak Harjo tetap menyisihkan dua keranjang terbaiknya untuk dibagikan kepada tetangga sekitar yang sedang kesulitan. 'Rezeki tidak pernah berkurang hanya karena dibagi, Nak,' ujarnya pelan sambil tersenyum kepada Raka.",
+      "image": null,
+      "question": "Nilai kehidupan yang paling menonjol dalam kutipan cerpen tersebut adalah ....",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nilai budaya tentang tata cara panen tradisional"
+        },
+        {
+          "id": "b",
+          "text": "Nilai sosial berupa kepedulian dan semangat berbagi dalam keterbatasan"
+        },
+        {
+          "id": "c",
+          "text": "Nilai estetika dalam menggambarkan suasana pedesaan"
+        },
+        {
+          "id": "d",
+          "text": "Nilai politik dalam pengelolaan distribusi hasil pertanian"
+        },
+        {
+          "id": "e",
+          "text": "Nilai historis perjuangan petani lokal"
+        }
+      ],
+      "answer": "b",
+      "weight": 1,
+      "explanation": "Sikap Pak Harjo yang tetap berbagi hasil panen kepada tetangga yang membutuhkan meskipun dirinya sendiri mengalami penurunan panen mencerminkan nilai sosial dan kepedulian antarsesama."
+    },
+    {
+      "id": "bind-08",
+      "type": "multiple_choice",
+      "materi": "Cerita Pendek (Cerpen)",
+      "indikator": "Mengidentifikasi teknik penggambaran watak tokoh secara tidak langsung (dramatik)",
+      "stimulus": "Begitu bel istirahat berbunyi, Dania langsung merapikan buku-buku di meja guru yang berantakan tanpa diminta siapa pun. Ia juga memungut bungkus plastik di dekat pintu kelas lalu membuangnya ke tempat sampah terpilah.",
+      "image": null,
+      "question": "Pilihlah dua pernyataan yang tepat mengenai analisis unsur intrinsik kutipan cerpen tersebut!",
+      "options": [
+        {
+          "id": "a",
+          "text": "Watak tokoh Dania digambarkan secara dramatik melalui tindakan/perilakunya"
+        },
+        {
+          "id": "b",
+          "text": "Tokoh Dania memiliki karakter peduli kebersihan dan berinisiatif tinggi"
+        },
+        {
+          "id": "c",
+          "text": "Sudut pandang yang digunakan adalah orang pertama pelaku utama"
+        },
+        {
+          "id": "d",
+          "text": "Watak tokoh dijelaskan secara analitik langsung oleh pengarang"
+        }
+      ],
+      "answer": [
+        "a",
+        "b"
+      ],
+      "weight": 2,
+      "explanation": "Pengarang menampilkan perilaku nyata tokoh Dania (merapikan buku dan membuang sampah) tanpa menyebut langsung 'Dania anak yang rajin', sehingga tekniknya adalah dramatik dan menunjukkan karakter peduli serta berinisiatif."
+    },
+    {
+      "id": "bind-09",
+      "type": "short_answer",
+      "materi": "Teks Persuasi",
+      "indikator": "Menyebutkan bagian struktur penutup dalam teks persuasi",
+      "stimulus": null,
+      "image": null,
+      "question": "Bagian akhir struktur teks persuasi yang berisi pengulangan ajakan atau rangkuman untuk meyakinkan kembali pembaca disebut ....",
+      "acceptedAnswers": [
+        "penegasan kembali",
+        "penegasan ulang"
+      ],
+      "weight": 2,
+      "explanation": "Struktur keempat (penutup) pada teks persuasi adalah 'penegasan kembali' (sering juga disebut penegasan ulang) yang berfungsi menguatkan ajakan yang telah disampaikan sebelumnya."
+    },
+    {
+      "id": "bind-10",
+      "type": "short_answer",
+      "materi": "Kaidah Kebahasaan",
+      "indikator": "Mengidentifikasi jenis kata kerja yang menyatakan proses berpikir atau merasakan",
+      "stimulus": "Contoh kata kerja: memikirkan, menyimpulkan, meyakini, dan merasakan.",
+      "image": null,
+      "question": "Jenis verba yang menggambarkan persepsi, proses berpikir, atau perasaan tokoh dalam teks argumentasi maupun cerpen disebut verba ....",
+      "acceptedAnswers": [
+        "mental",
+        "verba mental"
+      ],
+      "weight": 2,
+      "explanation": "Verba mental (kata kerja tingkah laku batin) adalah kata kerja yang mengekspresikan respons, pikiran, atau perasaan seseorang terhadap suatu tindakan atau peristiwa."
+    }
+  ]
+}

@@ -3,10 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>CBT Mandiri</title>
-  <meta name="description" content="CBT Mandiri – simulasi Computer Based Test untuk ASAS, ulangan harian, dan latihan mandiri. Berjalan sepenuhnya di browser.">
+  <title>CBT Mandiri – SMAN 3 Kota Blitar</title>
+  <meta name="description" content="CBT Mandiri – simulasi Computer Based Test untuk ASAS Ganjil 2026/2027 Kelas XI-2 SMAN 3 Kota Blitar, ulangan harian, dan latihan mandiri.">
   <meta name="theme-color" content="#0f6cbf">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f6cbf'/%3E%3Cpath d='M18 33l9 9 19-20' fill='none' stroke='white' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/lucide@0.460.0/dist/umd/lucide.min.js" defer></script>
@@ -15,7 +18,7 @@
 <body>
   <a class="skip-link" href="#view">Lewati ke konten utama</a>
 
-  <header class="navbar" role="banner">
+  <header class="navbar no-print" role="banner">
     <div class="navbar-inner">
       <button class="icon-btn nav-toggle" data-action="nav-toggle" aria-label="Buka menu" aria-expanded="false" aria-controls="main-nav">
         <i data-lucide="menu"></i>
@@ -24,7 +27,7 @@
         <span class="brand-logo" aria-hidden="true">
           <svg viewBox="0 0 64 64" width="34" height="34"><rect width="64" height="64" rx="14" fill="currentColor"/><path d="M18 33l9 9 19-20" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </span>
-        <span class="brand-text"><strong>CBT Mandiri</strong><small>Computer Based Test</small></span>
+        <span class="brand-text"><strong>CBT Mandiri</strong><small>SMAN 3 Kota Blitar</small></span>
       </a>
       <nav class="main-nav" id="main-nav" aria-label="Navigasi utama">
         <a href="#/" data-nav="dashboard"><i data-lucide="layout-dashboard"></i><span>Dasbor</span></a>
@@ -38,7 +41,7 @@
     </div>
   </header>
 
-  <div id="resume-banner" class="resume-banner" hidden></div>
+  <div id="resume-banner" class="resume-banner no-print" hidden></div>
 
   <main class="page" id="main">
     <div id="view" tabindex="-1">
@@ -48,11 +51,11 @@
 
   <footer class="site-footer no-print">
     <span>CBT Mandiri · Simulasi ASAS Ganjil 2026/2027 · XI-2 SMAN 3 Kota Blitar</span>
-    <span>Data tersimpan hanya di perangkat ini (LocalStorage &amp; IndexedDB).</span>
+    <span>Data tersimpan secara lokal di perangkat ini (LocalStorage &amp; IndexedDB).</span>
   </footer>
 
-  <div id="modal-root"></div>
-  <div id="toast-root" class="toast-root" aria-live="polite" aria-atomic="false"></div>
+  <div id="modal-root" class="no-print"></div>
+  <div id="toast-root" class="toast-root no-print" aria-live="polite" aria-atomic="false"></div>
   <input type="file" id="file-input" accept=".json,application/json" hidden>
 
   <noscript><div class="noscript">CBT Mandiri membutuhkan JavaScript. Aktifkan JavaScript di browser Anda.</div></noscript>
